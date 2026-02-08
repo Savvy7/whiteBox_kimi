@@ -1,3 +1,4 @@
 /.agents
 /.context
 /.env.local
+node_modules
