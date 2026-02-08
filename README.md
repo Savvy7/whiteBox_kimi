@@ -84,6 +84,30 @@ src/
 └── styles/             # Global CSS & Tailwind config
 ```
 
+## ☁️ Deployment
+
+### Vercel (Recommended)
+The easiest way to deploy is to use [Vercel](https://vercel.com).
+
+1.  Push your code to a GitHub repository.
+2.  Go to Vercel and sign up/login.
+3.  Click **"Add New..."** > **"Project"**.
+4.  Import your GitHub repository.
+5.  Vercel will detect `Vite` automatically.
+    - **Build Command**: `npm run build`
+    - **Output Directory**: `dist`
+6.  Click **Deploy**.
+
+### Netlify
+1.  Push your code to GitHub.
+2.  Log in to [Netlify](https://www.netlify.com).
+3.  Click **"Add new site"** > **"Import from Git"**.
+4.  Select your repository.
+5.  Settings:
+    - **Build command**: `npm run build`
+    - **Publish directory**: `dist`
+6.  Click **Deploy site**.
+
 ## 🗺️ Roadmap
 
 - [x] **MVP**: Natural Language Query, Interactive Graph, Node Exploration
